@@ -40,4 +40,5 @@ python app.py
 ```bash
 cd frontend
 npm run dev
+
 ```
